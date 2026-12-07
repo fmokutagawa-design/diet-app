@@ -1,38 +1,38 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T01:02:07.716Z",
+  "generatedAt": "2026-12-07T01:17:45.978Z",
   "sources": {
     "mcdonalds": {
       "status": "ok",
-      "updatedAt": "2026-12-06T01:01:27.687Z",
+      "updatedAt": "2026-12-07T01:16:58.830Z",
       "url": "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/",
       "count": 44,
       "label": "マクドナルド公式栄養成分表"
     },
     "mos": {
       "status": "ok",
-      "updatedAt": "2026-12-06T01:01:28.286Z",
+      "updatedAt": "2026-12-07T01:16:59.573Z",
       "url": "https://www.mos.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "モス公式メニュー・栄養成分情報"
     },
     "matsuya": {
       "status": "ok",
-      "updatedAt": "2026-12-06T01:01:30.276Z",
+      "updatedAt": "2026-12-07T01:17:01.505Z",
       "url": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
       "count": 70,
       "label": "松屋公式栄養成分表"
     },
     "sukiya": {
       "status": "ok",
-      "updatedAt": "2026-12-06T01:01:30.622Z",
+      "updatedAt": "2026-12-07T01:17:02.111Z",
       "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
       "count": 70,
       "label": "すき家公式栄養成分表"
     },
     "yoshinoya": {
       "status": "ok",
-      "updatedAt": "2026-12-06T01:01:31.072Z",
+      "updatedAt": "2026-12-07T01:17:02.745Z",
       "url": "https://www.yoshinoya.com/pdf/allergy/",
       "count": 72,
       "label": "吉野家公式栄養成分表"
@@ -43,19 +43,19 @@
       "url": "https://www.family.co.jp/goods/safety.html",
       "count": 33,
       "label": "ファミマ公式栄養成分情報（関東）",
-      "lastAttemptAt": "2026-12-06T01:01:34.000Z",
+      "lastAttemptAt": "2026-12-07T01:17:06.801Z",
       "error": "FamilyMart parse yielded only 27 items"
     },
     "seven": {
       "status": "ok",
-      "updatedAt": "2026-12-06T01:01:44.972Z",
+      "updatedAt": "2026-12-07T01:17:25.162Z",
       "url": "https://www.sej.co.jp/products/a/",
-      "count": 35,
+      "count": 37,
       "label": "セブン公式商品情報（関東）"
     },
     "lawson": {
       "status": "ok",
-      "updatedAt": "2026-12-06T01:02:06.010Z",
+      "updatedAt": "2026-12-07T01:17:44.008Z",
       "url": "https://www.lawson.co.jp/recommend/original/",
       "count": 80,
       "label": "ローソン公式商品情報（関東）"
@@ -66,7 +66,7 @@
       "url": "https://www.topvalu.net/items/",
       "count": 80,
       "label": "イオン トップバリュ公式商品情報",
-      "lastAttemptAt": "2026-12-06T01:02:07.531Z",
+      "lastAttemptAt": "2026-12-07T01:17:45.753Z",
       "error": "AEON/TOPVALU parse yielded only 0 items"
     },
     "aeonShinyoshida": {
@@ -75,7 +75,7 @@
       "url": "https://shop.aeon.com/netsuper/01050000030830/15.html",
       "count": 556,
       "label": "イオン横浜新吉田店 弁当・惣菜取扱情報",
-      "lastAttemptAt": "2026-12-06T01:02:07.716Z",
+      "lastAttemptAt": "2026-12-07T01:17:45.977Z",
       "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=2&sort=recommend: HTTP 403"
     },
     "dennys": {
@@ -84,12 +84,12 @@
       "url": "https://www.dennys.jp/safety/nutritional/",
       "count": 90,
       "label": "デニーズ公式栄養成分一覧",
-      "lastAttemptAt": "2026-12-06T01:01:32.385Z",
+      "lastAttemptAt": "2026-12-07T01:17:04.436Z",
       "error": "デニーズ parse yielded only 0 items"
     },
     "cocoichi": {
       "status": "ok",
-      "updatedAt": "2026-12-06T01:01:33.228Z",
+      "updatedAt": "2026-12-07T01:17:05.235Z",
       "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "CoCo壱番屋公式栄養成分情報"
@@ -9737,29 +9737,6 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/106199/"
     },
     {
-      "id": "seven-104020",
-      "n": "セブン ７プレミアムゴールド 金のチーズハンバーグ",
-      "s": [
-        "seven"
-      ],
-      "p": 20.7,
-      "kcal": 400,
-      "f": 29.4,
-      "yen": 429.84,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン dailydish",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/104020/"
-    },
-    {
       "id": "seven-054172",
       "n": "セブン バゲットサンド ローストビーフ",
       "s": [
@@ -10236,6 +10213,28 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/042664/"
     },
     {
+      "id": "seven-042179",
+      "n": "セブン ちいかわ 三ツ星のオムライス",
+      "s": [
+        "seven"
+      ],
+      "p": 17.1,
+      "kcal": 518,
+      "f": 18.5,
+      "yen": 537.84,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン bento",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/042179/"
+    },
+    {
       "id": "seven-092068",
       "n": "セブン 麺たっぷり ソース焼そば",
       "s": [
@@ -10391,6 +10390,28 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/040966/"
     },
     {
+      "id": "seven-044805",
+      "n": "セブン 香ばし野菜のコク旨あんかけ中華丼",
+      "s": [
+        "seven"
+      ],
+      "p": 13.3,
+      "kcal": 533,
+      "f": 13.8,
+      "yen": 645.84,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン bento",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/044805/"
+    },
+    {
       "id": "seven-302887",
       "n": "セブン たっぷりタルタルソースのフィッシュバーガー",
       "s": [
@@ -10411,6 +10432,29 @@
         "関東"
       ],
       "sourceUrl": "https://www.sej.co.jp/products/a/item/302887/"
+    },
+    {
+      "id": "seven-300575",
+      "n": "セブン ちぎりパン 濃厚チョコクリーム",
+      "s": [
+        "seven"
+      ],
+      "p": 8.2,
+      "kcal": 389,
+      "f": 16.3,
+      "yen": 170.64,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン bread",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/300575/"
     },
     {
       "id": "lawson-1532025_1996",
