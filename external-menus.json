@@ -1,59 +1,59 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:22:03.758Z",
+  "generatedAt": "2026-12-11T09:47:19.098Z",
   "sources": {
     "mcdonalds": {
       "status": "ok",
-      "updatedAt": "2026-12-10T08:21:03.478Z",
+      "updatedAt": "2026-12-11T09:46:18.690Z",
       "url": "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/",
       "count": 44,
       "label": "マクドナルド公式栄養成分表"
     },
     "mos": {
       "status": "ok",
-      "updatedAt": "2026-12-10T08:21:04.390Z",
+      "updatedAt": "2026-12-11T09:46:19.657Z",
       "url": "https://www.mos.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "モス公式メニュー・栄養成分情報"
     },
     "matsuya": {
       "status": "ok",
-      "updatedAt": "2026-12-10T08:21:06.177Z",
+      "updatedAt": "2026-12-11T09:46:22.568Z",
       "url": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261208_nutritional_matsuya.pdf",
       "count": 70,
       "label": "松屋公式栄養成分表"
     },
     "sukiya": {
       "status": "ok",
-      "updatedAt": "2026-12-10T08:21:06.596Z",
+      "updatedAt": "2026-12-11T09:46:23.009Z",
       "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
       "count": 70,
       "label": "すき家公式栄養成分表"
     },
     "yoshinoya": {
       "status": "ok",
-      "updatedAt": "2026-12-10T08:21:07.165Z",
+      "updatedAt": "2026-12-11T09:46:23.574Z",
       "url": "https://www.yoshinoya.com/pdf/allergy/",
       "count": 72,
       "label": "吉野家公式栄養成分表"
     },
     "famima": {
       "status": "ok",
-      "updatedAt": "2026-12-10T08:21:11.861Z",
+      "updatedAt": "2026-12-11T09:46:28.737Z",
       "url": "https://www.family.co.jp/goods/safety.html",
-      "count": 43,
+      "count": 37,
       "label": "ファミマ公式栄養成分情報（関東）"
     },
     "seven": {
       "status": "ok",
-      "updatedAt": "2026-12-10T08:21:27.217Z",
+      "updatedAt": "2026-12-11T09:46:44.084Z",
       "url": "https://www.sej.co.jp/products/a/",
       "count": 37,
       "label": "セブン公式商品情報（関東）"
     },
     "lawson": {
       "status": "ok",
-      "updatedAt": "2026-12-10T08:22:01.537Z",
+      "updatedAt": "2026-12-11T09:47:16.658Z",
       "url": "https://www.lawson.co.jp/recommend/original/",
       "count": 80,
       "label": "ローソン公式商品情報（関東）"
@@ -64,7 +64,7 @@
       "url": "https://www.topvalu.net/items/",
       "count": 80,
       "label": "イオン トップバリュ公式商品情報",
-      "lastAttemptAt": "2026-12-10T08:22:03.634Z",
+      "lastAttemptAt": "2026-12-11T09:47:18.928Z",
       "error": "AEON/TOPVALU parse yielded only 0 items"
     },
     "aeonShinyoshida": {
@@ -73,8 +73,8 @@
       "url": "https://shop.aeon.com/netsuper/01050000030830/15.html",
       "count": 556,
       "label": "イオン横浜新吉田店 弁当・惣菜取扱情報",
-      "lastAttemptAt": "2026-12-10T08:22:03.758Z",
-      "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=2&sort=recommend: HTTP 403"
+      "lastAttemptAt": "2026-12-11T09:47:19.098Z",
+      "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=3&sort=recommend: HTTP 403"
     },
     "dennys": {
       "status": "error",
@@ -82,12 +82,12 @@
       "url": "https://www.dennys.jp/safety/nutritional/",
       "count": 90,
       "label": "デニーズ公式栄養成分一覧",
-      "lastAttemptAt": "2026-12-10T08:21:08.920Z",
+      "lastAttemptAt": "2026-12-11T09:46:25.259Z",
       "error": "デニーズ parse yielded only 0 items"
     },
     "cocoichi": {
       "status": "ok",
-      "updatedAt": "2026-12-10T08:21:10.007Z",
+      "updatedAt": "2026-12-11T09:46:26.660Z",
       "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "CoCo壱番屋公式栄養成分情報"
@@ -8967,29 +8967,6 @@
       "sourceUrl": "https://www.family.co.jp/goods/sidedishes/1171044.html"
     },
     {
-      "id": "famima-040-0",
-      "n": "ファミマ たんぱく質が摂れる！ペッパーチキンたまごコッペ",
-      "s": [
-        "famima"
-      ],
-      "p": 17.4,
-      "kcal": 260,
-      "f": 11.1,
-      "yen": null,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ファミマ goods040",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.family.co.jp/goods/sandwich/0920346.html"
-    },
-    {
       "id": "famima-020-3",
       "n": "ファミマ 【関東の一部】炙り焼き鳥丼（むねもも）麦飯",
       "s": [
@@ -9215,52 +9192,6 @@
       "sourceUrl": "https://www.family.co.jp/goods/noodle/0812405.html"
     },
     {
-      "id": "famima-030-2",
-      "n": "ファミマ キンパ プルコギ（豚）",
-      "s": [
-        "famima"
-      ],
-      "p": 9.1,
-      "kcal": 224,
-      "f": 4.8,
-      "yen": null,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ファミマ goods030",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.family.co.jp/goods/sushi/0510455.html"
-    },
-    {
-      "id": "famima-100-1",
-      "n": "ファミマ コーンクリームシチュー",
-      "s": [
-        "famima"
-      ],
-      "p": 9.5,
-      "kcal": 237,
-      "f": 7.7,
-      "yen": null,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ファミマ goods100",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.family.co.jp/goods/deli/1022285.html"
-    },
-    {
       "id": "famima-040-5",
       "n": "ファミマ 【東京都の一部・神奈川県の一部】サーモントラウトのサンドイッチ ディルクリームチーズソース",
       "s": [
@@ -9351,29 +9282,6 @@
       "sourceUrl": "https://www.family.co.jp/goods/obento/0730037.html"
     },
     {
-      "id": "famima-040-8",
-      "n": "ファミマ ハムレタストマトサンド",
-      "s": [
-        "famima"
-      ],
-      "p": 8.8,
-      "kcal": 227,
-      "f": 11.3,
-      "yen": null,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ファミマ goods040",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.family.co.jp/goods/sandwich/0911085.html"
-    },
-    {
       "id": "famima-070-0",
       "n": "ファミマ 肉の旨み ミートソース",
       "s": [
@@ -9417,29 +9325,6 @@
         "関東"
       ],
       "sourceUrl": "https://www.family.co.jp/goods/sandwich/0920148.html"
-    },
-    {
-      "id": "famima-040-10",
-      "n": "ファミマ 【東北の一部・関東】全粒粉サンド チキン&きんぴらごぼう",
-      "s": [
-        "famima"
-      ],
-      "p": 10.6,
-      "kcal": 287,
-      "f": 14.9,
-      "yen": null,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ファミマ goods040",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.family.co.jp/goods/sandwich/0910941.html"
     },
     {
       "id": "famima-060-3",
@@ -9791,28 +9676,6 @@
         "関東"
       ],
       "sourceUrl": "https://www.family.co.jp/goods/obento/0616041.html"
-    },
-    {
-      "id": "famima-020-1",
-      "n": "ファミマ 特製ダレの炙り焼牛カルビ重",
-      "s": [
-        "famima"
-      ],
-      "p": 16.1,
-      "kcal": 694,
-      "f": 21.9,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ファミマ goods020",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.family.co.jp/goods/obento/0614207.html"
     },
     {
       "id": "famima-030-0",
@@ -10655,15 +10518,15 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/092122/"
     },
     {
-      "id": "seven-091967",
-      "n": "セブン 上州地粉の天ぷら鍋焼うどん",
+      "id": "seven-090416",
+      "n": "セブン ツルッとのど越し 冷しぶっかけうどん",
       "s": [
         "seven"
       ],
-      "p": 14.5,
-      "kcal": 620,
-      "f": 18.9,
-      "yen": 442.8,
+      "p": 9.3,
+      "kcal": 505,
+      "f": 12.6,
+      "yen": 378,
       "days": [
         "train",
         "rest"
@@ -10674,7 +10537,7 @@
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/091967/"
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/090416/"
     },
     {
       "id": "lawson-1532025_1996",
@@ -10974,29 +10837,6 @@
         "関東"
       ],
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1519796_1996.html"
-    },
-    {
-      "id": "lawson-1532590_1996",
-      "n": "ローソン 鶏の炭火焼き3種盛り",
-      "s": [
-        "lawson"
-      ],
-      "p": 27.2,
-      "kcal": 303,
-      "f": 15.3,
-      "yen": 399,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ローソン machikadochubo",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1532590_1996.html"
     },
     {
       "id": "lawson-1443791_1996",
@@ -11688,6 +11528,29 @@
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535003_1996.html"
     },
     {
+      "id": "lawson-1535382_1996",
+      "n": "ローソン からあげクン バジル＆ガーリック味",
+      "s": [
+        "lawson"
+      ],
+      "p": 15.1,
+      "kcal": 240,
+      "f": 16.6,
+      "yen": 298,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "ローソン fry",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535382_1996.html"
+    },
+    {
       "id": "lawson-1532663_1996",
       "n": "ローソン からあげクン だし醤油味",
       "s": [
@@ -12236,6 +12099,29 @@
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1390578_1996.html"
     },
     {
+      "id": "lawson-1535392_1996",
+      "n": "ローソン ROLLサンド チキンアラビアータ",
+      "s": [
+        "lawson"
+      ],
+      "p": 12.8,
+      "kcal": 239,
+      "f": 7.8,
+      "yen": 408,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "ローソン sandwich",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535392_1996.html"
+    },
+    {
       "id": "lawson-1532659_1996",
       "n": "ローソン コク旨ホワイトソース 海老グラタン",
       "s": [
@@ -12396,6 +12282,28 @@
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1533118_1996.html"
     },
     {
+      "id": "lawson-1535383_1996",
+      "n": "ローソン 神田まつや監修 海老かき揚げそば",
+      "s": [
+        "lawson"
+      ],
+      "p": 27.6,
+      "kcal": 544,
+      "f": 21.6,
+      "yen": 697,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "ローソン noodle",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535383_1996.html"
+    },
+    {
       "id": "lawson-1390579_1996",
       "n": "ローソン Ｌチキ レッド",
       "s": [
@@ -12461,51 +12369,6 @@
         "関東"
       ],
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1533116_1996.html"
-    },
-    {
-      "id": "lawson-1533287_1996",
-      "n": "ローソン 麺たっぷり！大盛 塩バジリコチーズ",
-      "s": [
-        "lawson"
-      ],
-      "p": 28.8,
-      "kcal": 579,
-      "f": 17.3,
-      "yen": 697,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ローソン pasta",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1533287_1996.html"
-    },
-    {
-      "id": "lawson-1430207_1996",
-      "n": "ローソン デミグラスハンバーグ",
-      "s": [
-        "lawson"
-      ],
-      "p": 8.6,
-      "kcal": 173,
-      "f": 10.2,
-      "yen": 211,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ローソン select/osozai",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1430207_1996.html"
     },
     {
       "id": "aeon-4549414726008",
