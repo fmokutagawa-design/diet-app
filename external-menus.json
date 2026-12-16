@@ -1,40 +1,40 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T14:43:17.088Z",
+  "generatedAt": "2026-12-16T08:57:33.426Z",
   "sources": {
     "mcdonalds": {
       "status": "ok",
-      "updatedAt": "2026-12-15T14:42:27.807Z",
+      "updatedAt": "2026-12-16T08:56:40.974Z",
       "url": "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/",
-      "count": 45,
+      "count": 44,
       "label": "マクドナルド公式栄養成分表"
     },
     "mos": {
       "status": "ok",
-      "updatedAt": "2026-12-15T14:42:28.693Z",
+      "updatedAt": "2026-12-16T08:56:42.103Z",
       "url": "https://www.mos.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "モス公式メニュー・栄養成分情報"
     },
     "matsuya": {
       "status": "ok",
-      "updatedAt": "2026-12-15T14:42:30.775Z",
+      "updatedAt": "2026-12-16T08:56:43.959Z",
       "url": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf",
       "count": 70,
       "label": "松屋公式栄養成分表"
     },
     "sukiya": {
       "status": "ok",
-      "updatedAt": "2026-12-15T14:42:31.184Z",
+      "updatedAt": "2026-12-16T08:56:44.520Z",
       "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
       "count": 70,
       "label": "すき家公式栄養成分表"
     },
     "yoshinoya": {
       "status": "ok",
-      "updatedAt": "2026-12-15T14:42:31.800Z",
+      "updatedAt": "2026-12-16T08:56:45.145Z",
       "url": "https://www.yoshinoya.com/pdf/allergy/",
-      "count": 72,
+      "count": 70,
       "label": "吉野家公式栄養成分表"
     },
     "famima": {
@@ -43,19 +43,19 @@
       "url": "https://www.family.co.jp/goods/safety.html",
       "count": 37,
       "label": "ファミマ公式栄養成分情報（関東）",
-      "lastAttemptAt": "2026-12-15T14:42:36.983Z",
+      "lastAttemptAt": "2026-12-16T08:56:50.103Z",
       "error": "FamilyMart parse yielded only 26 items"
     },
     "seven": {
       "status": "ok",
-      "updatedAt": "2026-12-15T14:42:46.657Z",
+      "updatedAt": "2026-12-16T08:57:07.038Z",
       "url": "https://www.sej.co.jp/products/a/",
       "count": 34,
       "label": "セブン公式商品情報（関東）"
     },
     "lawson": {
       "status": "ok",
-      "updatedAt": "2026-12-15T14:43:14.714Z",
+      "updatedAt": "2026-12-16T08:57:31.070Z",
       "url": "https://www.lawson.co.jp/recommend/original/",
       "count": 80,
       "label": "ローソン公式商品情報（関東）"
@@ -66,7 +66,7 @@
       "url": "https://www.topvalu.net/items/",
       "count": 80,
       "label": "イオン トップバリュ公式商品情報",
-      "lastAttemptAt": "2026-12-15T14:43:16.979Z",
+      "lastAttemptAt": "2026-12-16T08:57:33.226Z",
       "error": "AEON/TOPVALU parse yielded only 0 items"
     },
     "aeonShinyoshida": {
@@ -75,8 +75,8 @@
       "url": "https://shop.aeon.com/netsuper/01050000030830/15.html",
       "count": 556,
       "label": "イオン横浜新吉田店 弁当・惣菜取扱情報",
-      "lastAttemptAt": "2026-12-15T14:43:17.088Z",
-      "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=2&sort=recommend: HTTP 403"
+      "lastAttemptAt": "2026-12-16T08:57:33.426Z",
+      "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=1&sort=recommend: HTTP 403"
     },
     "dennys": {
       "status": "error",
@@ -84,12 +84,12 @@
       "url": "https://www.dennys.jp/safety/nutritional/",
       "count": 90,
       "label": "デニーズ公式栄養成分一覧",
-      "lastAttemptAt": "2026-12-15T14:42:33.977Z",
+      "lastAttemptAt": "2026-12-16T08:56:47.375Z",
       "error": "デニーズ parse yielded only 0 items"
     },
     "cocoichi": {
       "status": "ok",
-      "updatedAt": "2026-12-15T14:42:35.403Z",
+      "updatedAt": "2026-12-16T08:56:48.401Z",
       "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "CoCo壱番屋公式栄養成分情報"
@@ -866,25 +866,6 @@
       "official": true,
       "category": "バーガー",
       "sourceUrl": "https://www.mcdonalds.co.jp/products/1070/"
-    },
-    {
-      "id": "mcd-6510",
-      "n": "マクドナルド コク旨ボロネーゼグラコロ",
-      "s": [
-        "mcdonalds"
-      ],
-      "p": 12,
-      "kcal": 462,
-      "f": 24.5,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "バーガー",
-      "sourceUrl": "https://www.mcdonalds.co.jp/products/6510/"
     },
     {
       "id": "mcd-4010",
@@ -4768,7 +4749,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "yoshinoya-9-1731",
+      "id": "yoshinoya-9-1759",
       "n": "吉野家 烤鳗鱼碟（二条）",
       "s": [
         "yoshinoya"
@@ -4787,7 +4768,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1757",
+      "id": "yoshinoya-9-1785",
       "n": "吉野家 烤鳗鱼碟（一条）",
       "s": [
         "yoshinoya"
@@ -4826,7 +4807,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-6-2647",
+      "id": "yoshinoya-6-2621",
       "n": "吉野家 ジンギスカン単品",
       "s": [
         "yoshinoya"
@@ -4846,14 +4827,14 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1003",
+      "id": "yoshinoya-4-1086",
       "n": "吉野家 Wハムエッグ納豆定食",
       "s": [
         "yoshinoya"
       ],
-      "p": 33.4,
-      "kcal": 683,
-      "f": 19.1,
+      "p": 33.5,
+      "kcal": 677,
+      "f": 18.6,
       "yen": null,
       "days": [
         "train",
@@ -4865,13 +4846,13 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1271",
+      "id": "yoshinoya-4-1354",
       "n": "吉野家 特朝定食（鮭）",
       "s": [
         "yoshinoya"
       ],
       "p": 31.7,
-      "kcal": 653,
+      "kcal": 652,
       "f": 18,
       "yen": null,
       "days": [
@@ -4884,13 +4865,13 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1264",
+      "id": "yoshinoya-9-1348",
       "n": "吉野家 特惠早餐（鲑鱼）",
       "s": [
         "yoshinoya"
       ],
       "p": 31.7,
-      "kcal": 653,
+      "kcal": 652,
       "f": 18,
       "yen": null,
       "days": [
@@ -5017,7 +4998,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-540",
+      "id": "yoshinoya-9-625",
       "n": "吉野家 炸鸡块（１个）",
       "s": [
         "yoshinoya"
@@ -5056,18 +5037,17 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1816",
-      "n": "吉野家 牛鉄板カルビ皿",
+      "id": "yoshinoya-4-1059",
+      "n": "吉野家 Wハムエッグ牛小鉢定食",
       "s": [
         "yoshinoya"
       ],
-      "p": 20.5,
-      "kcal": 456,
-      "f": 33.8,
+      "p": 32.3,
+      "kcal": 715,
+      "f": 25.4,
       "yen": null,
       "days": [
-        "train",
-        "rest"
+        "train"
       ],
       "kind": "gai",
       "official": true,
@@ -5075,18 +5055,17 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1813",
-      "n": "吉野家 烤五花牛肉碟",
+      "id": "yoshinoya-9-1053",
+      "n": "吉野家 火腿双蛋套餐配小碟牛肉",
       "s": [
         "yoshinoya"
       ],
-      "p": 20.5,
-      "kcal": 456,
-      "f": 33.8,
+      "p": 32.3,
+      "kcal": 715,
+      "f": 25.4,
       "yen": null,
       "days": [
-        "train",
-        "rest"
+        "train"
       ],
       "kind": "gai",
       "official": true,
@@ -5112,50 +5091,14 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-976",
-      "n": "吉野家 Wハムエッグ牛小鉢定食",
-      "s": [
-        "yoshinoya"
-      ],
-      "p": 32.1,
-      "kcal": 721,
-      "f": 25.9,
-      "yen": null,
-      "days": [
-        "train"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "吉野家",
-      "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
-    },
-    {
-      "id": "yoshinoya-9-968",
-      "n": "吉野家 火腿双蛋套餐配小碟牛肉",
-      "s": [
-        "yoshinoya"
-      ],
-      "p": 32.1,
-      "kcal": 721,
-      "f": 25.9,
-      "yen": null,
-      "days": [
-        "train"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "吉野家",
-      "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
-    },
-    {
-      "id": "yoshinoya-9-1049",
+      "id": "yoshinoya-9-1133",
       "n": "吉野家 火腿鸡蛋套餐配纳豆",
       "s": [
         "yoshinoya"
       ],
-      "p": 24.1,
-      "kcal": 581,
-      "f": 13,
+      "p": 24.2,
+      "kcal": 578,
+      "f": 12.8,
       "yen": null,
       "days": [
         "train",
@@ -5167,7 +5110,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1788",
+      "id": "yoshinoya-4-1816",
       "n": "吉野家 牛鉄板焼肉皿",
       "s": [
         "yoshinoya"
@@ -5186,7 +5129,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1785",
+      "id": "yoshinoya-9-1813",
       "n": "吉野家 牛肉烤肉菜",
       "s": [
         "yoshinoya"
@@ -5205,7 +5148,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1681",
+      "id": "yoshinoya-4-1708",
       "n": "吉野家 牛鮭定食",
       "s": [
         "yoshinoya"
@@ -5224,7 +5167,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1677",
+      "id": "yoshinoya-9-1705",
       "n": "吉野家 牛肉鲑鱼套餐",
       "s": [
         "yoshinoya"
@@ -5243,7 +5186,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1083",
+      "id": "yoshinoya-4-1166",
       "n": "吉野家 焼魚牛小鉢定食",
       "s": [
         "yoshinoya"
@@ -5262,7 +5205,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1076",
+      "id": "yoshinoya-9-1160",
       "n": "吉野家 烤鲑鱼套餐配小碟牛肉",
       "s": [
         "yoshinoya"
@@ -5281,13 +5224,13 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1327",
+      "id": "yoshinoya-4-1410",
       "n": "吉野家 納豆定食",
       "s": [
         "yoshinoya"
       ],
       "p": 21.3,
-      "kcal": 544,
+      "kcal": 543,
       "f": 11.1,
       "yen": null,
       "days": [
@@ -5300,13 +5243,13 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1320",
+      "id": "yoshinoya-9-1405",
       "n": "吉野家 纳豆套餐",
       "s": [
         "yoshinoya"
       ],
       "p": 21.3,
-      "kcal": 544,
+      "kcal": 543,
       "f": 11.1,
       "yen": null,
       "days": [
@@ -5398,7 +5341,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1572",
+      "id": "yoshinoya-4-1627",
       "n": "吉野家 牛皿定食（大盛）",
       "s": [
         "yoshinoya"
@@ -5416,7 +5359,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1567",
+      "id": "yoshinoya-9-1623",
       "n": "吉野家 牛肉碟套餐",
       "s": [
         "yoshinoya"
@@ -5453,7 +5396,45 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1299",
+      "id": "yoshinoya-4-1113",
+      "n": "吉野家 ハムエッグ牛小鉢定食",
+      "s": [
+        "yoshinoya"
+      ],
+      "p": 23,
+      "kcal": 616,
+      "f": 19.6,
+      "yen": null,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "吉野家",
+      "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
+    },
+    {
+      "id": "yoshinoya-9-1106",
+      "n": "吉野家 火腿鸡蛋套餐配小碟牛肉",
+      "s": [
+        "yoshinoya"
+      ],
+      "p": 23,
+      "kcal": 616,
+      "f": 19.6,
+      "yen": null,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "吉野家",
+      "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
+    },
+    {
+      "id": "yoshinoya-4-1382",
       "n": "吉野家 焼魚定食（鮭）",
       "s": [
         "yoshinoya"
@@ -5472,7 +5453,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1292",
+      "id": "yoshinoya-9-1377",
       "n": "吉野家 烤鲑鱼套餐",
       "s": [
         "yoshinoya"
@@ -5491,45 +5472,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1030",
-      "n": "吉野家 ハムエッグ牛小鉢定食",
-      "s": [
-        "yoshinoya"
-      ],
-      "p": 22.9,
-      "kcal": 619,
-      "f": 19.8,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "吉野家",
-      "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
-    },
-    {
-      "id": "yoshinoya-9-1022",
-      "n": "吉野家 火腿鸡蛋套餐配小碟牛肉",
-      "s": [
-        "yoshinoya"
-      ],
-      "p": 22.9,
-      "kcal": 619,
-      "f": 19.8,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "吉野家",
-      "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
-    },
-    {
-      "id": "yoshinoya-4-1599",
+      "id": "yoshinoya-4-1654",
       "n": "吉野家 牛皿定食（並盛）",
       "s": [
         "yoshinoya"
@@ -5547,7 +5490,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-6-2702",
+      "id": "yoshinoya-6-2675",
       "n": "吉野家 ジンギスカン定食（並盛）",
       "s": [
         "yoshinoya"
@@ -5565,7 +5508,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-1110",
+      "id": "yoshinoya-4-1193",
       "n": "吉野家 納豆牛小鉢定食",
       "s": [
         "yoshinoya"
@@ -5584,7 +5527,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-1102",
+      "id": "yoshinoya-9-1187",
       "n": "吉野家 纳豆套餐配小碟牛肉",
       "s": [
         "yoshinoya"
@@ -5877,7 +5820,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-387",
+      "id": "yoshinoya-4-470",
       "n": "吉野家 肉だく牛黒カレー（並盛）",
       "s": [
         "yoshinoya"
@@ -5895,7 +5838,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-379",
+      "id": "yoshinoya-9-464",
       "n": "吉野家 增肉牛肉黑咖喱饭",
       "s": [
         "yoshinoya"
@@ -5913,7 +5856,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-6-2592",
+      "id": "yoshinoya-6-2565",
       "n": "吉野家 冷製牛鬼おろしぶっかけ定食",
       "s": [
         "yoshinoya"
@@ -5931,7 +5874,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-4-334",
+      "id": "yoshinoya-4-417",
       "n": "吉野家 牛カルビ黒カレー（並盛）",
       "s": [
         "yoshinoya"
@@ -5949,7 +5892,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-9-326",
+      "id": "yoshinoya-9-410",
       "n": "吉野家 烤五花牛肉黑咖喱饭",
       "s": [
         "yoshinoya"
@@ -5967,7 +5910,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-6-2620",
+      "id": "yoshinoya-6-2593",
       "n": "吉野家 冷製牛鬼おろしぶっかけ丼",
       "s": [
         "yoshinoya"
@@ -5985,7 +5928,7 @@
       "sourceUrl": "https://www.yoshinoya.com/pdf/allergy/"
     },
     {
-      "id": "yoshinoya-6-2401",
+      "id": "yoshinoya-6-2374",
       "n": "吉野家 メンチカツ",
       "s": [
         "yoshinoya"
