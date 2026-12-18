@@ -1,40 +1,38 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T22:54:43.407Z",
+  "generatedAt": "2026-12-18T22:53:33.275Z",
   "sources": {
     "mcdonalds": {
-      "status": "error",
-      "updatedAt": "2026-12-17T00:57:56.223Z",
+      "status": "ok",
+      "updatedAt": "2026-12-18T22:52:53.581Z",
       "url": "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/",
       "count": 44,
-      "label": "マクドナルド公式栄養成分表",
-      "lastAttemptAt": "2026-12-17T22:53:54.773Z",
-      "error": "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/: HTTP 403"
+      "label": "マクドナルド公式栄養成分表"
     },
     "mos": {
       "status": "ok",
-      "updatedAt": "2026-12-17T22:53:55.341Z",
+      "updatedAt": "2026-12-18T22:52:54.432Z",
       "url": "https://www.mos.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "モス公式メニュー・栄養成分情報"
     },
     "matsuya": {
       "status": "ok",
-      "updatedAt": "2026-12-17T22:53:58.427Z",
+      "updatedAt": "2026-12-18T22:52:56.338Z",
       "url": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf",
       "count": 70,
       "label": "松屋公式栄養成分表"
     },
     "sukiya": {
       "status": "ok",
-      "updatedAt": "2026-12-17T22:53:58.733Z",
+      "updatedAt": "2026-12-18T22:52:56.855Z",
       "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
       "count": 70,
       "label": "すき家公式栄養成分表"
     },
     "yoshinoya": {
       "status": "ok",
-      "updatedAt": "2026-12-17T22:53:59.121Z",
+      "updatedAt": "2026-12-18T22:52:57.325Z",
       "url": "https://www.yoshinoya.com/pdf/allergy/",
       "count": 70,
       "label": "吉野家公式栄養成分表"
@@ -45,19 +43,19 @@
       "url": "https://www.family.co.jp/goods/safety.html",
       "count": 37,
       "label": "ファミマ公式栄養成分情報（関東）",
-      "lastAttemptAt": "2026-12-17T22:54:02.431Z",
-      "error": "FamilyMart parse yielded only 26 items"
+      "lastAttemptAt": "2026-12-18T22:53:01.150Z",
+      "error": "FamilyMart parse yielded only 20 items"
     },
     "seven": {
       "status": "ok",
-      "updatedAt": "2026-12-17T22:54:18.214Z",
+      "updatedAt": "2026-12-18T22:53:16.045Z",
       "url": "https://www.sej.co.jp/products/a/",
       "count": 34,
       "label": "セブン公式商品情報（関東）"
     },
     "lawson": {
       "status": "ok",
-      "updatedAt": "2026-12-17T22:54:33.101Z",
+      "updatedAt": "2026-12-18T22:53:31.149Z",
       "url": "https://www.lawson.co.jp/recommend/original/",
       "count": 80,
       "label": "ローソン公式商品情報（関東）"
@@ -68,8 +66,8 @@
       "url": "https://www.topvalu.net/items/",
       "count": 80,
       "label": "イオン トップバリュ公式商品情報",
-      "lastAttemptAt": "2026-12-17T22:54:43.211Z",
-      "error": "fetch failed"
+      "lastAttemptAt": "2026-12-18T22:53:33.097Z",
+      "error": "AEON/TOPVALU parse yielded only 0 items"
     },
     "aeonShinyoshida": {
       "status": "error",
@@ -77,7 +75,7 @@
       "url": "https://shop.aeon.com/netsuper/01050000030830/15.html",
       "count": 556,
       "label": "イオン横浜新吉田店 弁当・惣菜取扱情報",
-      "lastAttemptAt": "2026-12-17T22:54:43.407Z",
+      "lastAttemptAt": "2026-12-18T22:53:33.275Z",
       "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=1&sort=recommend: HTTP 403"
     },
     "dennys": {
@@ -86,12 +84,12 @@
       "url": "https://www.dennys.jp/safety/nutritional/",
       "count": 90,
       "label": "デニーズ公式栄養成分一覧",
-      "lastAttemptAt": "2026-12-17T22:54:00.403Z",
+      "lastAttemptAt": "2026-12-18T22:52:58.960Z",
       "error": "デニーズ parse yielded only 0 items"
     },
     "cocoichi": {
       "status": "ok",
-      "updatedAt": "2026-12-17T22:54:01.343Z",
+      "updatedAt": "2026-12-18T22:52:59.711Z",
       "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "CoCo壱番屋公式栄養成分情報"
@@ -11195,6 +11193,52 @@
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1511375_1996.html"
     },
     {
+      "id": "lawson-1535594_1996",
+      "n": "ローソン 大海老天そば",
+      "s": [
+        "lawson"
+      ],
+      "p": 28,
+      "kcal": 410,
+      "f": 10,
+      "yen": 697,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "ローソン noodle",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535594_1996.html"
+    },
+    {
+      "id": "lawson-1535593_1996",
+      "n": "ローソン 直火焼ベーコン",
+      "s": [
+        "lawson"
+      ],
+      "p": 12,
+      "kcal": 176,
+      "f": 12.6,
+      "yen": 373,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "ローソン select/osozai",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535593_1996.html"
+    },
+    {
       "id": "lawson-1528382_1996",
       "n": "ローソン さばの塩焼",
       "s": [
@@ -12222,50 +12266,6 @@
         "関東"
       ],
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1390579_1996.html"
-    },
-    {
-      "id": "lawson-1534400_1996",
-      "n": "ローソン ヨード卵・光&reg;の親子丼",
-      "s": [
-        "lawson"
-      ],
-      "p": 24.8,
-      "kcal": 497,
-      "f": 10,
-      "yen": 697,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ローソン chilledbento",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1534400_1996.html"
-    },
-    {
-      "id": "lawson-1533287_1996",
-      "n": "ローソン 麺たっぷり！大盛 塩バジリコチーズ",
-      "s": [
-        "lawson"
-      ],
-      "p": 28.8,
-      "kcal": 579,
-      "f": 17.3,
-      "yen": 697,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ローソン pasta",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1533287_1996.html"
     },
     {
       "id": "aeon-4549414726008",
