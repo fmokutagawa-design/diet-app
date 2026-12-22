@@ -1,38 +1,38 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T22:34:10.811Z",
+  "generatedAt": "2026-12-22T01:37:19.209Z",
   "sources": {
     "mcdonalds": {
       "status": "ok",
-      "updatedAt": "2026-12-20T22:33:24.934Z",
+      "updatedAt": "2026-12-22T01:36:17.123Z",
       "url": "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/",
       "count": 44,
       "label": "マクドナルド公式栄養成分表"
     },
     "mos": {
       "status": "ok",
-      "updatedAt": "2026-12-20T22:33:25.992Z",
+      "updatedAt": "2026-12-22T01:36:18.025Z",
       "url": "https://www.mos.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "モス公式メニュー・栄養成分情報"
     },
     "matsuya": {
       "status": "ok",
-      "updatedAt": "2026-12-20T22:33:28.352Z",
-      "url": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf",
+      "updatedAt": "2026-12-22T01:36:19.542Z",
+      "url": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf",
       "count": 70,
       "label": "松屋公式栄養成分表"
     },
     "sukiya": {
       "status": "ok",
-      "updatedAt": "2026-12-20T22:33:28.948Z",
+      "updatedAt": "2026-12-22T01:36:20.077Z",
       "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
       "count": 70,
       "label": "すき家公式栄養成分表"
     },
     "yoshinoya": {
       "status": "ok",
-      "updatedAt": "2026-12-20T22:33:29.486Z",
+      "updatedAt": "2026-12-22T01:36:20.595Z",
       "url": "https://www.yoshinoya.com/pdf/allergy/",
       "count": 70,
       "label": "吉野家公式栄養成分表"
@@ -43,19 +43,19 @@
       "url": "https://www.family.co.jp/goods/safety.html",
       "count": 37,
       "label": "ファミマ公式栄養成分情報（関東）",
-      "lastAttemptAt": "2026-12-20T22:33:34.290Z",
-      "error": "FamilyMart parse yielded only 20 items"
+      "lastAttemptAt": "2026-12-22T01:36:25.386Z",
+      "error": "FamilyMart parse yielded only 12 items"
     },
     "seven": {
       "status": "ok",
-      "updatedAt": "2026-12-20T22:33:48.308Z",
+      "updatedAt": "2026-12-22T01:36:44.974Z",
       "url": "https://www.sej.co.jp/products/a/",
-      "count": 37,
+      "count": 34,
       "label": "セブン公式商品情報（関東）"
     },
     "lawson": {
       "status": "ok",
-      "updatedAt": "2026-12-20T22:34:08.406Z",
+      "updatedAt": "2026-12-22T01:37:16.669Z",
       "url": "https://www.lawson.co.jp/recommend/original/",
       "count": 80,
       "label": "ローソン公式商品情報（関東）"
@@ -66,7 +66,7 @@
       "url": "https://www.topvalu.net/items/",
       "count": 80,
       "label": "イオン トップバリュ公式商品情報",
-      "lastAttemptAt": "2026-12-20T22:34:10.719Z",
+      "lastAttemptAt": "2026-12-22T01:37:19.118Z",
       "error": "AEON/TOPVALU parse yielded only 0 items"
     },
     "aeonShinyoshida": {
@@ -75,7 +75,7 @@
       "url": "https://shop.aeon.com/netsuper/01050000030830/15.html",
       "count": 556,
       "label": "イオン横浜新吉田店 弁当・惣菜取扱情報",
-      "lastAttemptAt": "2026-12-20T22:34:10.811Z",
+      "lastAttemptAt": "2026-12-22T01:37:19.209Z",
       "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=2&sort=recommend: HTTP 403"
     },
     "dennys": {
@@ -84,12 +84,12 @@
       "url": "https://www.dennys.jp/safety/nutritional/",
       "count": 90,
       "label": "デニーズ公式栄養成分一覧",
-      "lastAttemptAt": "2026-12-20T22:33:31.538Z",
+      "lastAttemptAt": "2026-12-22T01:36:22.397Z",
       "error": "デニーズ parse yielded only 0 items"
     },
     "cocoichi": {
       "status": "ok",
-      "updatedAt": "2026-12-20T22:33:32.811Z",
+      "updatedAt": "2026-12-22T01:36:23.664Z",
       "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "CoCo壱番屋公式栄養成分情報"
@@ -2104,7 +2104,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-1128",
@@ -2124,10 +2124,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-3-1196",
+      "id": "matsuya-3-992",
       "n": "松屋 豚ロース焼肉ダブル単品(DELI)",
       "s": [
         "matsuya"
@@ -2143,10 +2143,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-3-1162",
+      "id": "matsuya-3-958",
       "n": "松屋 豚ロース焼肉単品(DELI)",
       "s": [
         "matsuya"
@@ -2163,7 +2163,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-1094",
@@ -2183,10 +2183,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-4-448",
+      "id": "matsuya-4-312",
       "n": "松屋 朝エッグ皿",
       "s": [
         "matsuya"
@@ -2203,7 +2203,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-6-312",
@@ -2223,7 +2223,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-720",
@@ -2243,7 +2243,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-1196",
@@ -2263,10 +2263,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-3-1400",
+      "id": "matsuya-3-1196",
       "n": "松屋 牛豆腐キムチチゲ(単品)",
       "s": [
         "matsuya"
@@ -2282,7 +2282,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-6-142",
@@ -2302,7 +2302,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-1102",
@@ -2322,7 +2322,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-762",
@@ -2341,7 +2341,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-448",
@@ -2361,7 +2361,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-1468",
@@ -2381,7 +2381,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-550",
@@ -2400,7 +2400,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-796",
@@ -2420,7 +2420,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-354",
@@ -2439,7 +2439,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-618",
@@ -2458,7 +2458,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-584",
@@ -2477,7 +2477,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-144",
@@ -2496,26 +2496,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
-    },
-    {
-      "id": "matsuya-3-550",
-      "n": "松屋 うまトマハンバーグ単品(DELI)",
-      "s": [
-        "matsuya"
-      ],
-      "p": 23.9,
-      "kcal": 551,
-      "f": 37.9,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-284",
@@ -2534,7 +2515,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-319",
@@ -2552,7 +2533,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-482",
@@ -2572,7 +2553,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-414",
@@ -2592,7 +2573,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-754",
@@ -2612,10 +2593,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-3-992",
+      "id": "matsuya-3-788",
       "n": "松屋 生姜焼き単品(DELI)",
       "s": [
         "matsuya"
@@ -2631,7 +2612,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-249",
@@ -2649,7 +2630,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-516",
@@ -2669,7 +2650,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-3-448",
@@ -2688,7 +2669,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-1136",
@@ -2708,10 +2689,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-4-346",
+      "id": "matsuya-4-210",
       "n": "松屋 炙り焼鮭朝定食",
       "s": [
         "matsuya"
@@ -2727,7 +2708,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-2-924",
@@ -2746,10 +2727,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-3-1094",
+      "id": "matsuya-3-890",
       "n": "松屋 豚ロース焼肉定食",
       "s": [
         "matsuya"
@@ -2764,7 +2745,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-822",
@@ -2784,7 +2765,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-3-142",
@@ -2804,7 +2785,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-3-176",
@@ -2822,7 +2803,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-3-244",
@@ -2840,7 +2821,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-1068",
@@ -2860,7 +2841,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-686",
@@ -2880,10 +2861,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-6-1332",
+      "id": "matsuya-6-1264",
       "n": "松屋 いぶりがっこ牛めし（小盛）",
       "s": [
         "matsuya"
@@ -2899,26 +2880,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
-    },
-    {
-      "id": "matsuya-3-890",
-      "n": "松屋 オニオングラタンチーズハンバーグ(単品)",
-      "s": [
-        "matsuya"
-      ],
-      "p": 23.4,
-      "kcal": 650,
-      "f": 45.4,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-1-789",
@@ -2937,7 +2899,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-1-279",
@@ -2956,29 +2918,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-3-686",
-      "n": "松屋 ブラウンハンバーグ単品(DELI)",
-      "s": [
-        "matsuya"
-      ],
-      "p": 18.4,
-      "kcal": 517,
-      "f": 36.1,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
-    },
-    {
-      "id": "matsuya-4-278",
+      "id": "matsuya-4-142",
       "n": "松屋 ソーセージエッグW定食",
       "s": [
         "matsuya"
@@ -2994,7 +2937,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-2-108",
@@ -3012,7 +2955,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-626",
@@ -3031,7 +2974,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-2-618",
@@ -3050,10 +2993,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-6-1468",
+      "id": "matsuya-6-1400",
       "n": "松屋 いぶりがっこ牛めし（あたま大盛）",
       "s": [
         "matsuya"
@@ -3068,7 +3011,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-2-958",
@@ -3087,10 +3030,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-6-1366",
+      "id": "matsuya-6-1298",
       "n": "松屋 いぶりがっこ牛めし（並盛）",
       "s": [
         "matsuya"
@@ -3105,7 +3048,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-3-312",
@@ -3124,7 +3067,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-1-313",
@@ -3142,7 +3085,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-524",
@@ -3160,7 +3103,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-2-652",
@@ -3178,7 +3121,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-5-652",
@@ -3198,10 +3141,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-4-244",
+      "id": "matsuya-4-108",
       "n": "松屋 ソーセージエッグ定食",
       "s": [
         "matsuya"
@@ -3217,28 +3160,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-6-1264",
-      "n": "松屋 チャーシューエッグ丼",
-      "s": [
-        "matsuya"
-      ],
-      "p": 26,
-      "kcal": 845,
-      "f": 41.3,
-      "yen": null,
-      "days": [
-        "train"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
-    },
-    {
-      "id": "matsuya-3-1570",
+      "id": "matsuya-3-1366",
       "n": "松屋 たっぷり鬼おろしポン酢牛皿定食",
       "s": [
         "matsuya"
@@ -3253,7 +3178,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-1-449",
@@ -3272,10 +3197,10 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
-      "id": "matsuya-3-1434",
+      "id": "matsuya-3-1230",
       "n": "松屋 たっぷり牛皿定食",
       "s": [
         "matsuya"
@@ -3290,7 +3215,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-1-619",
@@ -3309,7 +3234,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-6-1230",
@@ -3328,7 +3253,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-6-1196",
@@ -3347,7 +3272,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-1-585",
@@ -3365,7 +3290,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-1-755",
@@ -3383,7 +3308,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-7-966",
@@ -3401,7 +3326,7 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "matsuya-1-245",
@@ -3419,7 +3344,81 @@
       "kind": "gai",
       "official": true,
       "category": "松屋",
-      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf"
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
+    },
+    {
+      "id": "matsuya-1-109",
+      "n": "松屋 牛めし（小盛）",
+      "s": [
+        "matsuya"
+      ],
+      "p": 14.5,
+      "kcal": 495,
+      "f": 21.5,
+      "yen": null,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "松屋",
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
+    },
+    {
+      "id": "matsuya-2-720",
+      "n": "松屋 松屋の牛焼肉丼(小盛)",
+      "s": [
+        "matsuya"
+      ],
+      "p": 18.5,
+      "kcal": 632,
+      "f": 32.4,
+      "yen": null,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "松屋",
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
+    },
+    {
+      "id": "matsuya-7-830",
+      "n": "松屋 たっぷり牛皿定食(沖縄)",
+      "s": [
+        "matsuya"
+      ],
+      "p": 23.3,
+      "kcal": 797,
+      "f": 35.4,
+      "yen": null,
+      "days": [
+        "train"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "松屋",
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
+    },
+    {
+      "id": "matsuya-3-108",
+      "n": "松屋 牛焼肉定食",
+      "s": [
+        "matsuya"
+      ],
+      "p": 23.3,
+      "kcal": 806,
+      "f": 41.3,
+      "yen": null,
+      "days": [
+        "train"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "松屋",
+      "sourceUrl": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf"
     },
     {
       "id": "sukiya-3-13",
@@ -3442,7 +3441,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-8-10",
+      "id": "sukiya-9-1",
       "n": "すき家 からあげ（６個）",
       "s": [
         "sukiya"
@@ -3462,7 +3461,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-8-9",
+      "id": "sukiya-9-0",
       "n": "すき家 からあげ（２個）",
       "s": [
         "sukiya"
@@ -3482,7 +3481,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-5-38",
+      "id": "sukiya-5-32",
       "n": "すき家 うな皿（並盛）",
       "s": [
         "sukiya"
@@ -3502,7 +3501,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-5-39",
+      "id": "sukiya-5-33",
       "n": "すき家 うな皿（特盛）",
       "s": [
         "sukiya"
@@ -3561,25 +3560,6 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-5-52",
-      "n": "すき家 うな牛皿（特盛）",
-      "s": [
-        "sukiya"
-      ],
-      "p": 40.8,
-      "kcal": 685,
-      "f": 50.9,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "すき家",
-      "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
-    },
-    {
       "id": "sukiya-3-4",
       "n": "すき家 かつぶしオクラ牛丼ライト（並盛）",
       "s": [
@@ -3619,7 +3599,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-6-21",
+      "id": "sukiya-6-23",
       "n": "すき家 鮭・納豆定食（ミニ）",
       "s": [
         "sukiya"
@@ -3686,25 +3666,6 @@
       "p": 29.5,
       "kcal": 514,
       "f": 33.7,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "すき家",
-      "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
-    },
-    {
-      "id": "sukiya-5-51",
-      "n": "すき家 うな牛皿（並盛）",
-      "s": [
-        "sukiya"
-      ],
-      "p": 25.3,
-      "kcal": 443,
-      "f": 33,
       "yen": null,
       "days": [
         "train",
@@ -3908,7 +3869,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-6-22",
+      "id": "sukiya-6-24",
       "n": "すき家 鮭・納豆定食（並盛）",
       "s": [
         "sukiya"
@@ -3946,7 +3907,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-6-27",
+      "id": "sukiya-6-29",
       "n": "すき家 さば納豆定食（ミニ）",
       "s": [
         "sukiya"
@@ -4040,7 +4001,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-6-15",
+      "id": "sukiya-6-17",
       "n": "すき家 鮭定食（ミニ）",
       "s": [
         "sukiya"
@@ -4134,7 +4095,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-6-18",
+      "id": "sukiya-6-20",
       "n": "すき家 納豆定食（ミニ）",
       "s": [
         "sukiya"
@@ -4191,7 +4152,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-9-3",
+      "id": "sukiya-9-5",
       "n": "すき家 牛すき鍋（たまご２個）（並盛）",
       "s": [
         "sukiya"
@@ -4454,7 +4415,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-5-43",
+      "id": "sukiya-5-37",
       "n": "すき家 おんたまうな丼（ごはん少なめ）",
       "s": [
         "sukiya"
@@ -4484,25 +4445,6 @@
       "yen": null,
       "days": [
         "train"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "すき家",
-      "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
-    },
-    {
-      "id": "sukiya-5-18",
-      "n": "すき家 おんたまねぎ塩豚タン丼（ごはん少なめ）",
-      "s": [
-        "sukiya"
-      ],
-      "p": 24.5,
-      "kcal": 585,
-      "f": 16.8,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
       ],
       "kind": "gai",
       "official": true,
@@ -4636,7 +4578,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-6-16",
+      "id": "sukiya-6-18",
       "n": "すき家 鮭定食（並盛）",
       "s": [
         "sukiya"
@@ -4655,7 +4597,7 @@
       "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
     },
     {
-      "id": "sukiya-9-1",
+      "id": "sukiya-9-3",
       "n": "すき家 牛すき鍋（たまご１個）（並盛）",
       "s": [
         "sukiya"
@@ -4742,6 +4684,61 @@
       "days": [
         "train",
         "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "すき家",
+      "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
+    },
+    {
+      "id": "sukiya-6-26",
+      "n": "すき家 さば定食（ミニ）",
+      "s": [
+        "sukiya"
+      ],
+      "p": 22.1,
+      "kcal": 550,
+      "f": 22.5,
+      "yen": null,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "すき家",
+      "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
+    },
+    {
+      "id": "sukiya-7-22",
+      "n": "すき家 塩さばたまかけ朝食（並盛）",
+      "s": [
+        "sukiya"
+      ],
+      "p": 31.8,
+      "kcal": 796,
+      "f": 30.6,
+      "yen": null,
+      "days": [
+        "train"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "すき家",
+      "sourceUrl": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf"
+    },
+    {
+      "id": "sukiya-5-38",
+      "n": "すき家 おんたまうな丼（並盛）",
+      "s": [
+        "sukiya"
+      ],
+      "p": 29.7,
+      "kcal": 746,
+      "f": 24.4,
+      "yen": null,
+      "days": [
+        "train"
       ],
       "kind": "gai",
       "official": true,
@@ -9665,15 +9662,15 @@
       "sourceUrl": "https://www.family.co.jp/goods/sushi/0517027.html"
     },
     {
-      "id": "seven-106270",
-      "n": "セブン 鰹だし香るねぎ鍋",
+      "id": "seven-103901",
+      "n": "セブン たんぱく質が摂れる鶏むね肉サラダ",
       "s": [
         "seven"
       ],
-      "p": 14.5,
-      "kcal": 139,
-      "f": 5.2,
-      "yen": 559.44,
+      "p": 21.7,
+      "kcal": 186,
+      "f": 9.3,
+      "yen": 483.84,
       "days": [
         "train",
         "rest",
@@ -9681,56 +9678,11 @@
       ],
       "kind": "gai",
       "official": true,
-      "category": "セブン dailydish",
+      "category": "セブン salad",
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/106270/"
-    },
-    {
-      "id": "seven-106335",
-      "n": "セブン 鴨ねぎ鍋",
-      "s": [
-        "seven"
-      ],
-      "p": 16.9,
-      "kcal": 166,
-      "f": 7.2,
-      "yen": 645.84,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン dailydish",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/106335/"
-    },
-    {
-      "id": "seven-092181",
-      "n": "セブン 国産鶏むね天ちくわ磯辺天うどん",
-      "s": [
-        "seven"
-      ],
-      "p": 34.2,
-      "kcal": 474,
-      "f": 7.5,
-      "yen": 594,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン men",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/092181/"
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/103901/"
     },
     {
       "id": "seven-150071",
@@ -9825,6 +9777,52 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/092019/"
     },
     {
+      "id": "seven-092187",
+      "n": "セブン 鰹香る旨みつゆ 海老天そば",
+      "s": [
+        "seven"
+      ],
+      "p": 18.2,
+      "kcal": 323,
+      "f": 6.2,
+      "yen": 645.84,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン men",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/092187/"
+    },
+    {
+      "id": "seven-106364",
+      "n": "セブン ハーブ香る 肉団子のトマトスープ",
+      "s": [
+        "seven"
+      ],
+      "p": 15.4,
+      "kcal": 299,
+      "f": 15.7,
+      "yen": 492.48,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン dailydish",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/106364/"
+    },
+    {
       "id": "seven-092161",
       "n": "セブン チーズ推し クワトロチーズ焼きパスタ はちみつソース付き",
       "s": [
@@ -9870,37 +9868,15 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/091962/"
     },
     {
-      "id": "seven-092137",
-      "n": "セブン 贅沢濃厚 海老のトマトクリームパスタ",
+      "id": "seven-054036",
+      "n": "セブン 照焼チキンとたまごサンド",
       "s": [
         "seven"
       ],
-      "p": 32.2,
-      "kcal": 665,
-      "f": 21,
-      "yen": 753.84,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン pasta",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/092137/"
-    },
-    {
-      "id": "seven-106259",
-      "n": "セブン ペッパーポークと彩り野菜のサラダ",
-      "s": [
-        "seven"
-      ],
-      "p": 11.9,
-      "kcal": 248,
-      "f": 14.4,
-      "yen": 570.24,
+      "p": 15,
+      "kcal": 309,
+      "f": 16.2,
+      "yen": 385.56,
       "days": [
         "train",
         "rest",
@@ -9908,44 +9884,22 @@
       ],
       "kind": "gai",
       "official": true,
-      "category": "セブン salad",
+      "category": "セブン sandwich",
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/106259/"
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/054036/"
     },
     {
-      "id": "seven-092182",
-      "n": "セブン 甘旨つゆで味わう 豚肉そば",
+      "id": "seven-054025",
+      "n": "セブン 照焼チキンとたまごサンド",
       "s": [
         "seven"
       ],
-      "p": 25.1,
-      "kcal": 533,
-      "f": 23.1,
-      "yen": 699.84,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン men",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/092182/"
-    },
-    {
-      "id": "seven-092048",
-      "n": "セブン 北海道産玄蕎麦使用石臼挽きそば粉のざるそば",
-      "s": [
-        "seven"
-      ],
-      "p": 15.3,
-      "kcal": 327,
-      "f": 2,
-      "yen": 496.8,
+      "p": 15,
+      "kcal": 309,
+      "f": 16.2,
+      "yen": 385.56,
       "days": [
         "train",
         "rest",
@@ -9953,11 +9907,34 @@
       ],
       "kind": "gai",
       "official": true,
-      "category": "セブン men",
+      "category": "セブン sandwich",
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/092048/"
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/054025/"
+    },
+    {
+      "id": "seven-103795",
+      "n": "セブン 豚肉ときくらげのふんわり中華玉子炒め",
+      "s": [
+        "seven"
+      ],
+      "p": 14.2,
+      "kcal": 300,
+      "f": 18.4,
+      "yen": 397.44,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン dailydish",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/103795/"
     },
     {
       "id": "seven-104504",
@@ -10006,6 +9983,27 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/103836/"
     },
     {
+      "id": "seven-042057",
+      "n": "セブン 甘辛タレの唐揚げ丼",
+      "s": [
+        "seven"
+      ],
+      "p": 36.1,
+      "kcal": 814,
+      "f": 29.8,
+      "yen": 753.84,
+      "days": [
+        "train"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン bento",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/042057/"
+    },
+    {
       "id": "seven-091989",
       "n": "セブン こんがりチーズのマカロニグラタン",
       "s": [
@@ -10052,15 +10050,15 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/092132/"
     },
     {
-      "id": "seven-092160",
-      "n": "セブン チーズ推し たっぷりチーズの濃厚パスタ カチョエペペ風",
+      "id": "seven-090426",
+      "n": "セブン スープに沼る クラムチャウダースープパスタ",
       "s": [
         "seven"
       ],
-      "p": 25.7,
-      "kcal": 629,
-      "f": 26.4,
-      "yen": 594,
+      "p": 21.3,
+      "kcal": 539,
+      "f": 21.3,
+      "yen": 645.84,
       "days": [
         "train",
         "rest"
@@ -10071,29 +10069,7 @@
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/092160/"
-    },
-    {
-      "id": "seven-303304",
-      "n": "セブン ＢＩＧバーガー オニオンマヨネーズ",
-      "s": [
-        "seven"
-      ],
-      "p": 17,
-      "kcal": 452,
-      "f": 21.4,
-      "yen": 321.84,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン bread",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/303304/"
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/090426/"
     },
     {
       "id": "seven-091809",
@@ -10163,72 +10139,26 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/091777/"
     },
     {
-      "id": "seven-054194",
-      "n": "セブン バゲット パストラミ＆クリームチーズ",
+      "id": "seven-092157",
+      "n": "セブン 海老入り香ばしあんかけ焼そば",
       "s": [
         "seven"
       ],
-      "p": 10.4,
-      "kcal": 289,
-      "f": 14.9,
-      "yen": 320.76,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン sandwich",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/054194/"
-    },
-    {
-      "id": "seven-054192",
-      "n": "セブン バゲット パストラミ＆クリームチーズ",
-      "s": [
-        "seven"
-      ],
-      "p": 10.4,
-      "kcal": 289,
-      "f": 14.9,
-      "yen": 320.76,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン sandwich",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/054192/"
-    },
-    {
-      "id": "seven-092110",
-      "n": "セブン 牛肉の旨み ビーフシチュードリア",
-      "s": [
-        "seven"
-      ],
-      "p": 16.4,
-      "kcal": 472,
-      "f": 17.3,
-      "yen": 645.84,
+      "p": 20.1,
+      "kcal": 586,
+      "f": 24.5,
+      "yen": 594,
       "days": [
         "train",
         "rest"
       ],
       "kind": "gai",
       "official": true,
-      "category": "セブン gratin",
+      "category": "セブン men",
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/092110/"
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/092157/"
     },
     {
       "id": "seven-290590",
@@ -10277,27 +10207,6 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/290514/"
     },
     {
-      "id": "seven-042868",
-      "n": "セブン 豚焼肉弁当（唐辛子マヨネーズ）",
-      "s": [
-        "seven"
-      ],
-      "p": 27.1,
-      "kcal": 817,
-      "f": 28.8,
-      "yen": 645.84,
-      "days": [
-        "train"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン bento",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/042868/"
-    },
-    {
       "id": "seven-054040",
       "n": "セブン ジューシーハムサンド",
       "s": [
@@ -10321,26 +10230,27 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/054040/"
     },
     {
-      "id": "seven-042825",
-      "n": "セブン 豚焼肉唐辛子マヨネーズ巻４巻",
+      "id": "seven-054023",
+      "n": "セブン ジューシーハムサンド",
       "s": [
         "seven"
       ],
-      "p": 15,
-      "kcal": 468,
-      "f": 24.9,
-      "yen": 429.84,
+      "p": 12,
+      "kcal": 362,
+      "f": 21.1,
+      "yen": 374.76,
       "days": [
         "train",
-        "rest"
+        "rest",
+        "night"
       ],
       "kind": "gai",
       "official": true,
-      "category": "セブン sushi",
+      "category": "セブン sandwich",
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/042825/"
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/054023/"
     },
     {
       "id": "seven-150473",
@@ -10434,15 +10344,37 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/091957/"
     },
     {
-      "id": "seven-303182",
-      "n": "セブン 粗挽きポークフランク 粒マスタードマヨ使用",
+      "id": "seven-092122",
+      "n": "セブン 天ぷら鍋焼うどん",
       "s": [
         "seven"
       ],
-      "p": 10.9,
-      "kcal": 408,
-      "f": 23.7,
-      "yen": 213.84,
+      "p": 14.5,
+      "kcal": 545,
+      "f": 13.9,
+      "yen": 399.6,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン men",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/092122/"
+    },
+    {
+      "id": "seven-043013",
+      "n": "セブン おおきなおむすび 照焼チキンマヨネーズ",
+      "s": [
+        "seven"
+      ],
+      "p": 8.1,
+      "kcal": 361,
+      "f": 7.7,
+      "yen": 289.44,
       "days": [
         "train",
         "rest",
@@ -10450,11 +10382,11 @@
       ],
       "kind": "gai",
       "official": true,
-      "category": "セブン bread",
+      "category": "セブン onigiri",
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/303182/"
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/043013/"
     },
     {
       "id": "seven-300575",
@@ -10480,26 +10412,26 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/300575/"
     },
     {
-      "id": "seven-042574",
-      "n": "セブン 鶏唐揚げマヨネーズ巻４巻",
+      "id": "seven-090416",
+      "n": "セブン ツルッとのど越し 冷しぶっかけうどん",
       "s": [
         "seven"
       ],
-      "p": 10.3,
-      "kcal": 499,
-      "f": 20.5,
-      "yen": 419.04,
+      "p": 9.3,
+      "kcal": 505,
+      "f": 12.6,
+      "yen": 378,
       "days": [
         "train",
         "rest"
       ],
       "kind": "gai",
       "official": true,
-      "category": "セブン sushi",
+      "category": "セブン men",
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/042574/"
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/090416/"
     },
     {
       "id": "lawson-1532025_1996",
@@ -10523,6 +10455,29 @@
         "関東"
       ],
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1532025_1996.html"
+    },
+    {
+      "id": "lawson-1491323_1996",
+      "n": "ローソン 若鶏の砂肝にんにく",
+      "s": [
+        "lawson"
+      ],
+      "p": 21.4,
+      "kcal": 160,
+      "f": 4.9,
+      "yen": 399,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "ローソン machikadochubo",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1491323_1996.html"
     },
     {
       "id": "lawson-1535308_1996",
@@ -11077,29 +11032,6 @@
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1534952_1996.html"
     },
     {
-      "id": "lawson-1474132_1996",
-      "n": "ローソン 直火焼ベーコン",
-      "s": [
-        "lawson"
-      ],
-      "p": 12.6,
-      "kcal": 154,
-      "f": 9.9,
-      "yen": 373,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ローソン select/osozai",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1474132_1996.html"
-    },
-    {
       "id": "lawson-1535491_1996",
       "n": "ローソン 北京ダック風(鶏の甜麺醤仕立て)",
       "s": [
@@ -11444,29 +11376,6 @@
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1390563_1996.html"
     },
     {
-      "id": "lawson-1535002_1996",
-      "n": "ローソン からあげクン 黄金チキンレッド味",
-      "s": [
-        "lawson"
-      ],
-      "p": 14.5,
-      "kcal": 228,
-      "f": 14.9,
-      "yen": 298,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ローソン fry",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535002_1996.html"
-    },
-    {
       "id": "lawson-1390564_1996",
       "n": "ローソン からあげクン レッド",
       "s": [
@@ -11534,29 +11443,6 @@
         "関東"
       ],
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1533639_1996.html"
-    },
-    {
-      "id": "lawson-1535003_1996",
-      "n": "ローソン からあげクン 黄金チキン味",
-      "s": [
-        "lawson"
-      ],
-      "p": 14.5,
-      "kcal": 230,
-      "f": 15.4,
-      "yen": 298,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ローソン fry",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535003_1996.html"
     },
     {
       "id": "lawson-1535382_1996",
@@ -11628,15 +11514,15 @@
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1533852_1996.html"
     },
     {
-      "id": "lawson-1494923_1996",
-      "n": "ローソン 重慶飯店監修 四川風麻婆豆腐",
+      "id": "lawson-1533285_1996",
+      "n": "ローソン 1食分の野菜あんかけラーメン",
       "s": [
         "lawson"
       ],
-      "p": 12.8,
-      "kcal": 210,
-      "f": 10.6,
-      "yen": 491,
+      "p": 25.2,
+      "kcal": 415,
+      "f": 7.8,
+      "yen": 599,
       "days": [
         "train",
         "rest",
@@ -11644,11 +11530,11 @@
       ],
       "kind": "gai",
       "official": true,
-      "category": "ローソン select/osozai",
+      "category": "ローソン noodle",
       "regions": [
         "関東"
       ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1494923_1996.html"
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1533285_1996.html"
     },
     {
       "id": "lawson-1390525_1996",
@@ -11672,29 +11558,6 @@
         "関東"
       ],
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1390525_1996.html"
-    },
-    {
-      "id": "lawson-1533285_1996",
-      "n": "ローソン 1食分の野菜あんかけラーメン",
-      "s": [
-        "lawson"
-      ],
-      "p": 25.2,
-      "kcal": 418,
-      "f": 7.3,
-      "yen": 599,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "ローソン noodle",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1533285_1996.html"
     },
     {
       "id": "lawson-1521414_1996",
@@ -12313,6 +12176,28 @@
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535383_1996.html"
     },
     {
+      "id": "lawson-1535857_1996",
+      "n": "ローソン ソースたっぷり生パスタ ミートカルボナーラ",
+      "s": [
+        "lawson"
+      ],
+      "p": 28.6,
+      "kcal": 567,
+      "f": 12.9,
+      "yen": 646,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "ローソン pasta",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1535857_1996.html"
+    },
+    {
       "id": "lawson-1390579_1996",
       "n": "ローソン Ｌチキ レッド",
       "s": [
@@ -12334,6 +12219,50 @@
         "関東"
       ],
       "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1390579_1996.html"
+    },
+    {
+      "id": "lawson-1534400_1996",
+      "n": "ローソン ヨード卵・光&reg;の親子丼",
+      "s": [
+        "lawson"
+      ],
+      "p": 24.8,
+      "kcal": 497,
+      "f": 10,
+      "yen": 697,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "ローソン chilledbento",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1534400_1996.html"
+    },
+    {
+      "id": "lawson-1533287_1996",
+      "n": "ローソン 麺たっぷり！大盛 塩バジリコチーズ",
+      "s": [
+        "lawson"
+      ],
+      "p": 28.8,
+      "kcal": 579,
+      "f": 17.3,
+      "yen": 697,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "ローソン pasta",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.lawson.co.jp/recommend/original/detail/1533287_1996.html"
     },
     {
       "id": "aeon-4549414726008",
