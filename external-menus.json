@@ -1,38 +1,38 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T23:46:08.858Z",
+  "generatedAt": "2026-12-24T23:36:17.107Z",
   "sources": {
     "mcdonalds": {
       "status": "ok",
-      "updatedAt": "2026-12-23T23:45:36.478Z",
+      "updatedAt": "2026-12-24T23:35:42.777Z",
       "url": "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/",
       "count": 44,
       "label": "マクドナルド公式栄養成分表"
     },
     "mos": {
       "status": "ok",
-      "updatedAt": "2026-12-23T23:45:37.287Z",
+      "updatedAt": "2026-12-24T23:35:43.352Z",
       "url": "https://www.mos.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "モス公式メニュー・栄養成分情報"
     },
     "matsuya": {
       "status": "ok",
-      "updatedAt": "2026-12-23T23:45:38.968Z",
+      "updatedAt": "2026-12-24T23:35:45.819Z",
       "url": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf",
       "count": 70,
       "label": "松屋公式栄養成分表"
     },
     "sukiya": {
       "status": "ok",
-      "updatedAt": "2026-12-23T23:45:39.473Z",
+      "updatedAt": "2026-12-24T23:35:46.196Z",
       "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
       "count": 70,
       "label": "すき家公式栄養成分表"
     },
     "yoshinoya": {
       "status": "ok",
-      "updatedAt": "2026-12-23T23:45:39.974Z",
+      "updatedAt": "2026-12-24T23:35:46.602Z",
       "url": "https://www.yoshinoya.com/pdf/allergy/",
       "count": 70,
       "label": "吉野家公式栄養成分表"
@@ -43,19 +43,19 @@
       "url": "https://www.family.co.jp/goods/safety.html",
       "count": 37,
       "label": "ファミマ公式栄養成分情報（関東）",
-      "lastAttemptAt": "2026-12-23T23:45:43.686Z",
+      "lastAttemptAt": "2026-12-24T23:35:49.899Z",
       "error": "FamilyMart parse yielded only 12 items"
     },
     "seven": {
       "status": "ok",
-      "updatedAt": "2026-12-23T23:45:53.472Z",
+      "updatedAt": "2026-12-24T23:36:03.273Z",
       "url": "https://www.sej.co.jp/products/a/",
       "count": 34,
       "label": "セブン公式商品情報（関東）"
     },
     "lawson": {
       "status": "ok",
-      "updatedAt": "2026-12-23T23:46:06.909Z",
+      "updatedAt": "2026-12-24T23:36:15.227Z",
       "url": "https://www.lawson.co.jp/recommend/original/",
       "count": 80,
       "label": "ローソン公式商品情報（関東）"
@@ -66,7 +66,7 @@
       "url": "https://www.topvalu.net/items/",
       "count": 80,
       "label": "イオン トップバリュ公式商品情報",
-      "lastAttemptAt": "2026-12-23T23:46:08.757Z",
+      "lastAttemptAt": "2026-12-24T23:36:17.000Z",
       "error": "AEON/TOPVALU parse yielded only 0 items"
     },
     "aeonShinyoshida": {
@@ -75,8 +75,8 @@
       "url": "https://shop.aeon.com/netsuper/01050000030830/15.html",
       "count": 556,
       "label": "イオン横浜新吉田店 弁当・惣菜取扱情報",
-      "lastAttemptAt": "2026-12-23T23:46:08.858Z",
-      "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=1&sort=recommend: HTTP 403"
+      "lastAttemptAt": "2026-12-24T23:36:17.107Z",
+      "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=4&sort=recommend: HTTP 403"
     },
     "dennys": {
       "status": "error",
@@ -84,12 +84,12 @@
       "url": "https://www.dennys.jp/safety/nutritional/",
       "count": 90,
       "label": "デニーズ公式栄養成分一覧",
-      "lastAttemptAt": "2026-12-23T23:45:41.400Z",
+      "lastAttemptAt": "2026-12-24T23:35:47.872Z",
       "error": "デニーズ parse yielded only 0 items"
     },
     "cocoichi": {
       "status": "ok",
-      "updatedAt": "2026-12-23T23:45:42.433Z",
+      "updatedAt": "2026-12-24T23:35:48.791Z",
       "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "CoCo壱番屋公式栄養成分情報"
@@ -7770,7 +7770,7 @@
       "s": [
         "cocoichi"
       ],
-      "p": 18.3,
+      "p": 19.5,
       "kcal": 702,
       "f": 30.8,
       "yen": null,
@@ -7843,9 +7843,9 @@
       "s": [
         "cocoichi"
       ],
-      "p": 18.1,
-      "kcal": 688,
-      "f": 29.8,
+      "p": 19,
+      "kcal": 679,
+      "f": 28.9,
       "yen": null,
       "days": [
         "train",
@@ -7862,9 +7862,9 @@
       "s": [
         "cocoichi"
       ],
-      "p": 10.8,
-      "kcal": 681,
-      "f": 17,
+      "p": 10.4,
+      "kcal": 668,
+      "f": 15.6,
       "yen": null,
       "days": [
         "train",
@@ -7876,18 +7876,17 @@
       "sourceUrl": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf"
     },
     {
-      "id": "cocoichi-2-854",
-      "n": "CoCo壱 カレーらーめん",
+      "id": "cocoichi-2-837",
+      "n": "CoCo壱 チャーシューカレーらーめん",
       "s": [
         "cocoichi"
       ],
-      "p": 20.4,
-      "kcal": 656,
-      "f": 23.3,
+      "p": 23.8,
+      "kcal": 741,
+      "f": 36.6,
       "yen": null,
       "days": [
-        "train",
-        "rest"
+        "train"
       ],
       "kind": "gai",
       "official": true,
@@ -7918,8 +7917,8 @@
       "s": [
         "cocoichi"
       ],
-      "p": 33.2,
-      "kcal": 748,
+      "p": 33,
+      "kcal": 755,
       "f": 50.6,
       "yen": null,
       "days": [
@@ -8063,7 +8062,7 @@
         "cocoichi"
       ],
       "p": 15.5,
-      "kcal": 789,
+      "kcal": 790,
       "f": 23.1,
       "yen": null,
       "days": [
@@ -8094,17 +8093,18 @@
       "sourceUrl": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf"
     },
     {
-      "id": "cocoichi-2-837",
-      "n": "CoCo壱 チャーシューカレーらーめん",
+      "id": "cocoichi-2-854",
+      "n": "CoCo壱 カレーらーめん",
       "s": [
         "cocoichi"
       ],
-      "p": 26.2,
-      "kcal": 811,
-      "f": 37.3,
+      "p": 18,
+      "kcal": 586,
+      "f": 22.6,
       "yen": null,
       "days": [
-        "train"
+        "train",
+        "rest"
       ],
       "kind": "gai",
       "official": true,
@@ -8148,6 +8148,25 @@
       "sourceUrl": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf"
     },
     {
+      "id": "cocoichi-3-1106",
+      "n": "CoCo壱 手仕込とんかつ",
+      "s": [
+        "cocoichi"
+      ],
+      "p": 23.7,
+      "kcal": 576,
+      "f": 45.1,
+      "yen": null,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "CoCo壱",
+      "sourceUrl": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf"
+    },
+    {
       "id": "cocoichi-2-1116",
       "n": "CoCo壱 海の幸カレー",
       "s": [
@@ -8166,33 +8185,14 @@
       "sourceUrl": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf"
     },
     {
-      "id": "cocoichi-3-1106",
-      "n": "CoCo壱 手仕込とんかつ",
-      "s": [
-        "cocoichi"
-      ],
-      "p": 23.2,
-      "kcal": 571,
-      "f": 45.1,
-      "yen": null,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "CoCo壱",
-      "sourceUrl": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf"
-    },
-    {
       "id": "cocoichi-2-1171",
       "n": "CoCo壱 イカカレー",
       "s": [
         "cocoichi"
       ],
-      "p": 24.1,
+      "p": 24,
       "kcal": 839,
-      "f": 25.2,
+      "f": 25.3,
       "yen": null,
       "days": [
         "train"
@@ -8227,8 +8227,8 @@
         "cocoichi"
       ],
       "p": 15.4,
-      "kcal": 846,
-      "f": 30.2,
+      "kcal": 847,
+      "f": 30.5,
       "yen": null,
       "days": [
         "train"
@@ -8281,8 +8281,8 @@
       "s": [
         "cocoichi"
       ],
-      "p": 11.9,
-      "kcal": 872,
+      "p": 11.8,
+      "kcal": 873,
       "f": 34.9,
       "yen": null,
       "days": [
@@ -8317,7 +8317,7 @@
       "s": [
         "cocoichi"
       ],
-      "p": 23.9,
+      "p": 23.1,
       "kcal": 896,
       "f": 34.1,
       "yen": null,
@@ -8371,8 +8371,8 @@
       "s": [
         "cocoichi"
       ],
-      "p": 22.1,
-      "kcal": 942,
+      "p": 22.2,
+      "kcal": 943,
       "f": 32.3,
       "yen": null,
       "days": [
@@ -8390,7 +8390,7 @@
         "cocoichi"
       ],
       "p": 21.2,
-      "kcal": 980,
+      "kcal": 981,
       "f": 41.5,
       "yen": null,
       "days": [
@@ -8408,7 +8408,7 @@
         "cocoichi"
       ],
       "p": 16.1,
-      "kcal": 415,
+      "kcal": 419,
       "f": 30.4,
       "yen": null,
       "days": [
@@ -8428,7 +8428,7 @@
         "cocoichi"
       ],
       "p": 21.3,
-      "kcal": 414,
+      "kcal": 417,
       "f": 25.4,
       "yen": null,
       "days": [
@@ -8448,7 +8448,7 @@
         "cocoichi"
       ],
       "p": 29.2,
-      "kcal": 995,
+      "kcal": 996,
       "f": 36.4,
       "yen": null,
       "days": [
@@ -8465,8 +8465,8 @@
       "s": [
         "cocoichi"
       ],
-      "p": 28.6,
-      "kcal": 1026,
+      "p": 28.1,
+      "kcal": 1040,
       "f": 41.4,
       "yen": null,
       "days": [
@@ -8484,8 +8484,28 @@
         "cocoichi"
       ],
       "p": 15.4,
-      "kcal": 357,
+      "kcal": 358,
       "f": 22.8,
+      "yen": null,
+      "days": [
+        "train",
+        "rest",
+        "night"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "CoCo壱",
+      "sourceUrl": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf"
+    },
+    {
+      "id": "cocoichi-3-1258",
+      "n": "CoCo壱 豚しゃぶ",
+      "s": [
+        "cocoichi"
+      ],
+      "p": 15,
+      "kcal": 352,
+      "f": 33.2,
       "yen": null,
       "days": [
         "train",
@@ -8504,31 +8524,11 @@
         "cocoichi"
       ],
       "p": 20.5,
-      "kcal": 1047,
+      "kcal": 1050,
       "f": 40.7,
       "yen": null,
       "days": [
         "train"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "CoCo壱",
-      "sourceUrl": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf"
-    },
-    {
-      "id": "cocoichi-3-1258",
-      "n": "CoCo壱 豚しゃぶ",
-      "s": [
-        "cocoichi"
-      ],
-      "p": 12.6,
-      "kcal": 351,
-      "f": 33.2,
-      "yen": null,
-      "days": [
-        "train",
-        "rest",
-        "night"
       ],
       "kind": "gai",
       "official": true,
@@ -8542,7 +8542,7 @@
         "cocoichi"
       ],
       "p": 9.5,
-      "kcal": 346,
+      "kcal": 349,
       "f": 22.4,
       "yen": null,
       "days": [
@@ -8561,8 +8561,8 @@
       "s": [
         "cocoichi"
       ],
-      "p": 17.6,
-      "kcal": 325,
+      "p": 17.1,
+      "kcal": 339,
       "f": 23.1,
       "yen": null,
       "days": [
@@ -8602,7 +8602,7 @@
         "cocoichi"
       ],
       "p": 18.2,
-      "kcal": 294,
+      "kcal": 295,
       "f": 18.1,
       "yen": null,
       "days": [
@@ -8622,7 +8622,7 @@
         "cocoichi"
       ],
       "p": 10.2,
-      "kcal": 279,
+      "kcal": 280,
       "f": 23.2,
       "yen": null,
       "days": [
@@ -8681,8 +8681,8 @@
       "s": [
         "cocoichi"
       ],
-      "p": 11.1,
-      "kcal": 241,
+      "p": 11.2,
+      "kcal": 242,
       "f": 14,
       "yen": null,
       "days": [
@@ -8741,8 +8741,8 @@
       "s": [
         "cocoichi"
       ],
-      "p": 10.6,
-      "kcal": 195,
+      "p": 10.3,
+      "kcal": 203,
       "f": 13.9,
       "yen": null,
       "days": [
@@ -8761,7 +8761,7 @@
       "s": [
         "cocoichi"
       ],
-      "p": 12.9,
+      "p": 12.1,
       "kcal": 195,
       "f": 15.8,
       "yen": null,
@@ -8801,9 +8801,9 @@
       "s": [
         "cocoichi"
       ],
-      "p": 13.1,
+      "p": 13,
       "kcal": 138,
-      "f": 6.9,
+      "f": 7,
       "yen": null,
       "days": [
         "train",
