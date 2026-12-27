@@ -1,38 +1,38 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T22:52:07.649Z",
+  "generatedAt": "2026-12-27T22:58:12.552Z",
   "sources": {
     "mcdonalds": {
       "status": "ok",
-      "updatedAt": "2026-12-26T22:51:30.510Z",
+      "updatedAt": "2026-12-27T22:57:41.676Z",
       "url": "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/",
       "count": 44,
       "label": "マクドナルド公式栄養成分表"
     },
     "mos": {
       "status": "ok",
-      "updatedAt": "2026-12-26T22:51:31.300Z",
+      "updatedAt": "2026-12-27T22:57:42.534Z",
       "url": "https://www.mos.jp/menu/pdf/nutrition.pdf",
-      "count": 58,
+      "count": 59,
       "label": "モス公式メニュー・栄養成分情報"
     },
     "matsuya": {
       "status": "ok",
-      "updatedAt": "2026-12-26T22:51:32.875Z",
+      "updatedAt": "2026-12-27T22:57:44.025Z",
       "url": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261222_nutritional_matsuya.pdf",
       "count": 70,
       "label": "松屋公式栄養成分表"
     },
     "sukiya": {
       "status": "ok",
-      "updatedAt": "2026-12-26T22:51:33.751Z",
+      "updatedAt": "2026-12-27T22:57:44.634Z",
       "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
       "count": 70,
       "label": "すき家公式栄養成分表"
     },
     "yoshinoya": {
       "status": "ok",
-      "updatedAt": "2026-12-26T22:51:34.281Z",
+      "updatedAt": "2026-12-27T22:57:45.295Z",
       "url": "https://www.yoshinoya.com/pdf/allergy/",
       "count": 70,
       "label": "吉野家公式栄養成分表"
@@ -43,19 +43,19 @@
       "url": "https://www.family.co.jp/goods/safety.html",
       "count": 37,
       "label": "ファミマ公式栄養成分情報（関東）",
-      "lastAttemptAt": "2026-12-26T22:51:38.166Z",
+      "lastAttemptAt": "2026-12-27T22:57:49.159Z",
       "error": "FamilyMart parse yielded only 10 items"
     },
     "seven": {
       "status": "ok",
-      "updatedAt": "2026-12-26T22:51:46.118Z",
+      "updatedAt": "2026-12-27T22:57:57.055Z",
       "url": "https://www.sej.co.jp/products/a/",
       "count": 34,
       "label": "セブン公式商品情報（関東）"
     },
     "lawson": {
       "status": "ok",
-      "updatedAt": "2026-12-26T22:52:05.558Z",
+      "updatedAt": "2026-12-27T22:58:10.526Z",
       "url": "https://www.lawson.co.jp/recommend/original/",
       "count": 80,
       "label": "ローソン公式商品情報（関東）"
@@ -66,7 +66,7 @@
       "url": "https://www.topvalu.net/items/",
       "count": 80,
       "label": "イオン トップバリュ公式商品情報",
-      "lastAttemptAt": "2026-12-26T22:52:07.464Z",
+      "lastAttemptAt": "2026-12-27T22:58:12.398Z",
       "error": "AEON/TOPVALU parse yielded only 0 items"
     },
     "aeonShinyoshida": {
@@ -75,8 +75,8 @@
       "url": "https://shop.aeon.com/netsuper/01050000030830/15.html",
       "count": 556,
       "label": "イオン横浜新吉田店 弁当・惣菜取扱情報",
-      "lastAttemptAt": "2026-12-26T22:52:07.649Z",
-      "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=2&sort=recommend: HTTP 503"
+      "lastAttemptAt": "2026-12-27T22:58:12.552Z",
+      "error": "https://shop.aeon.com/netsuper/01050000030830/15.html?p=1&sort=recommend: HTTP 503"
     },
     "dennys": {
       "status": "error",
@@ -84,12 +84,12 @@
       "url": "https://www.dennys.jp/safety/nutritional/",
       "count": 90,
       "label": "デニーズ公式栄養成分一覧",
-      "lastAttemptAt": "2026-12-26T22:51:35.954Z",
+      "lastAttemptAt": "2026-12-27T22:57:46.895Z",
       "error": "デニーズ parse yielded only 0 items"
     },
     "cocoichi": {
       "status": "ok",
-      "updatedAt": "2026-12-26T22:51:36.738Z",
+      "updatedAt": "2026-12-27T22:57:47.752Z",
       "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "CoCo壱番屋公式栄養成分情報"
@@ -2085,6 +2085,25 @@
       "official": true,
       "category": "モス category 35",
       "sourceUrl": "https://www.mos.jp/menu/detail/nutrition/?menu_id=020130&c_id=35"
+    },
+    {
+      "id": "mos-211307",
+      "n": "モス ボックスポテト ～ホワイト&ミートソース～",
+      "s": [
+        "mos"
+      ],
+      "p": 9.3,
+      "kcal": 580,
+      "f": 28.7,
+      "yen": 660,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "モス category 26",
+      "sourceUrl": "https://www.mos.jp/menu/detail/nutrition/?menu_id=211307&c_id=26"
     },
     {
       "id": "matsuya-5-788",
@@ -9756,52 +9775,6 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/150370/"
     },
     {
-      "id": "seven-092019",
-      "n": "セブン 鶏塩そうめん",
-      "s": [
-        "seven"
-      ],
-      "p": 12.3,
-      "kcal": 204,
-      "f": 3.3,
-      "yen": 354.24,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン men",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/092019/"
-    },
-    {
-      "id": "seven-092187",
-      "n": "セブン 鰹香る旨みつゆ 海老天そば",
-      "s": [
-        "seven"
-      ],
-      "p": 18.2,
-      "kcal": 323,
-      "f": 6.2,
-      "yen": 645.84,
-      "days": [
-        "train",
-        "rest",
-        "night"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン men",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/092187/"
-    },
-    {
       "id": "seven-106364",
       "n": "セブン ハーブ香る 肉団子のトマトスープ",
       "s": [
@@ -10052,6 +10025,28 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/092132/"
     },
     {
+      "id": "seven-091709",
+      "n": "セブン 香ばし麺の五目あんかけ焼そば",
+      "s": [
+        "seven"
+      ],
+      "p": 20.5,
+      "kcal": 481,
+      "f": 10.5,
+      "yen": 594,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン men",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/091709/"
+    },
+    {
       "id": "seven-090426",
       "n": "セブン スープに沼る クラムチャウダースープパスタ",
       "s": [
@@ -10139,6 +10134,27 @@
         "関東"
       ],
       "sourceUrl": "https://www.sej.co.jp/products/a/item/091777/"
+    },
+    {
+      "id": "seven-041240",
+      "n": "セブン ２種盛り チーズチキンカツ弁当",
+      "s": [
+        "seven"
+      ],
+      "p": 26.2,
+      "kcal": 758,
+      "f": 21.2,
+      "yen": 734.4,
+      "days": [
+        "train"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン bento",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/041240/"
     },
     {
       "id": "seven-092157",
@@ -10368,6 +10384,28 @@
       "sourceUrl": "https://www.sej.co.jp/products/a/item/092122/"
     },
     {
+      "id": "seven-091967",
+      "n": "セブン 上州地粉の天ぷら鍋焼うどん",
+      "s": [
+        "seven"
+      ],
+      "p": 14.5,
+      "kcal": 620,
+      "f": 18.9,
+      "yen": 442.8,
+      "days": [
+        "train",
+        "rest"
+      ],
+      "kind": "gai",
+      "official": true,
+      "category": "セブン men",
+      "regions": [
+        "関東"
+      ],
+      "sourceUrl": "https://www.sej.co.jp/products/a/item/091967/"
+    },
+    {
       "id": "seven-043013",
       "n": "セブン おおきなおむすび 照焼チキンマヨネーズ",
       "s": [
@@ -10412,28 +10450,6 @@
         "関東"
       ],
       "sourceUrl": "https://www.sej.co.jp/products/a/item/300575/"
-    },
-    {
-      "id": "seven-090416",
-      "n": "セブン ツルッとのど越し 冷しぶっかけうどん",
-      "s": [
-        "seven"
-      ],
-      "p": 9.3,
-      "kcal": 505,
-      "f": 12.6,
-      "yen": 378,
-      "days": [
-        "train",
-        "rest"
-      ],
-      "kind": "gai",
-      "official": true,
-      "category": "セブン men",
-      "regions": [
-        "関東"
-      ],
-      "sourceUrl": "https://www.sej.co.jp/products/a/item/090416/"
     },
     {
       "id": "lawson-1532025_1996",
