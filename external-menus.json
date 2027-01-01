@@ -1,38 +1,38 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T00:31:01.762Z",
+  "generatedAt": "2027-01-01T00:48:55.777Z",
   "sources": {
     "mcdonalds": {
       "status": "ok",
-      "updatedAt": "2026-12-31T00:30:23.217Z",
+      "updatedAt": "2027-01-01T00:48:25.267Z",
       "url": "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/",
       "count": 44,
       "label": "マクドナルド公式栄養成分表"
     },
     "mos": {
       "status": "ok",
-      "updatedAt": "2026-12-31T00:30:24.502Z",
+      "updatedAt": "2027-01-01T00:48:25.909Z",
       "url": "https://www.mos.jp/menu/pdf/nutrition.pdf",
       "count": 59,
       "label": "モス公式メニュー・栄養成分情報"
     },
     "matsuya": {
       "status": "ok",
-      "updatedAt": "2026-12-31T00:30:26.543Z",
+      "updatedAt": "2027-01-01T00:48:28.273Z",
       "url": "https://bento.matsuyafoods.co.jp/matsuya/pdf/261229_nutritional_matsuya.pdf",
       "count": 70,
       "label": "松屋公式栄養成分表"
     },
     "sukiya": {
       "status": "ok",
-      "updatedAt": "2026-12-31T00:30:27.113Z",
+      "updatedAt": "2027-01-01T00:48:28.653Z",
       "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
       "count": 70,
       "label": "すき家公式栄養成分表"
     },
     "yoshinoya": {
       "status": "ok",
-      "updatedAt": "2026-12-31T00:30:28.938Z",
+      "updatedAt": "2027-01-01T00:48:29.055Z",
       "url": "https://www.yoshinoya.com/pdf/allergy/",
       "count": 70,
       "label": "吉野家公式栄養成分表"
@@ -43,19 +43,19 @@
       "url": "https://www.family.co.jp/goods/safety.html",
       "count": 37,
       "label": "ファミマ公式栄養成分情報（関東）",
-      "lastAttemptAt": "2026-12-31T00:30:33.298Z",
+      "lastAttemptAt": "2027-01-01T00:48:32.156Z",
       "error": "FamilyMart parse yielded only 16 items"
     },
     "seven": {
       "status": "ok",
-      "updatedAt": "2026-12-31T00:30:42.749Z",
+      "updatedAt": "2027-01-01T00:48:40.624Z",
       "url": "https://www.sej.co.jp/products/a/",
       "count": 40,
       "label": "セブン公式商品情報（関東）"
     },
     "lawson": {
       "status": "ok",
-      "updatedAt": "2026-12-31T00:30:59.239Z",
+      "updatedAt": "2027-01-01T00:48:53.824Z",
       "url": "https://www.lawson.co.jp/recommend/original/",
       "count": 80,
       "label": "ローソン公式商品情報（関東）"
@@ -66,7 +66,7 @@
       "url": "https://www.topvalu.net/items/",
       "count": 80,
       "label": "イオン トップバリュ公式商品情報",
-      "lastAttemptAt": "2026-12-31T00:31:01.399Z",
+      "lastAttemptAt": "2027-01-01T00:48:55.529Z",
       "error": "AEON/TOPVALU parse yielded only 0 items"
     },
     "aeonShinyoshida": {
@@ -75,7 +75,7 @@
       "url": "https://shop.aeon.com/netsuper/01050000030830/15.html",
       "count": 556,
       "label": "イオン横浜新吉田店 弁当・惣菜取扱情報",
-      "lastAttemptAt": "2026-12-31T00:31:01.762Z",
+      "lastAttemptAt": "2027-01-01T00:48:55.777Z",
       "error": "AEON Shinyoshida inventory parse yielded only 0 items"
     },
     "dennys": {
@@ -84,12 +84,12 @@
       "url": "https://www.dennys.jp/safety/nutritional/",
       "count": 90,
       "label": "デニーズ公式栄養成分一覧",
-      "lastAttemptAt": "2026-12-31T00:30:30.555Z",
+      "lastAttemptAt": "2027-01-01T00:48:30.284Z",
       "error": "デニーズ parse yielded only 0 items"
     },
     "cocoichi": {
       "status": "ok",
-      "updatedAt": "2026-12-31T00:30:31.711Z",
+      "updatedAt": "2027-01-01T00:48:31.087Z",
       "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
       "count": 58,
       "label": "CoCo壱番屋公式栄養成分情報"
